@@ -1,0 +1,7 @@
+# Your Name
+
+> Canonical machine-readable resume and portfolio links.
+
+## Resume
+- [Markdown Resume](./resume.md): Plain-text, agent-readable resume.
+- [PDF Resume](./resume.pdf): Print-formatted single-column PDF.
