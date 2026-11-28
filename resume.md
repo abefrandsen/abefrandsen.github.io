@@ -36,8 +36,8 @@ Senior machine learning scientist excited about realizing the potential of AI an
 - Defines a structured research state and a collection of skills and workflows that help maintain human oversight while enabling AI to do productive work. 
 
 ### Confluence - Flexible Data Pipelines & PyTorch Models · [github.com/abefrandsen/confluence](https://github.com/abefrandsen/confluence) 
-- An ergonomic toolset for building and iterating on Python function compositions and PyTorch models in YAML configs.
-- Utilizes OmegaConf features plus minimal additional syntax; supports pre-flight validation to catch bugs early. 
+- An ergonomic toolset for building and iterating on Python function compositions and PyTorch models.
+- Utilizes YAML, OmegaConf, and minimal additional syntax; supports pre-flight validation to catch bugs early. 
 
 
 ## Technical Skills
