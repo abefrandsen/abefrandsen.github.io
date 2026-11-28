@@ -7,7 +7,7 @@ Boulder, CO · [github.com/abefrandsen](https://github.com/abefrandsen) · [link
 
 ## Summary
 
-Senior machine learning scientist excited about realizing the potential of AI and ML to accelerate scientific and technological progress. Executes ML work from research to production, maintaining rigorous design and evaluation standards throughout and building infrastructure that elevates both individual and team-wide output. Finds the right abstractions and fruitful research directions when approaching open-ended problems. 
+Executes ML work from research to production, maintaining rigorous design and evaluation standards throughout and building infrastructure that elevates both individual and team-wide output. Finds the right abstractions and fruitful research directions when approaching open-ended problems. Focused on wielding ML and AI to build better technology and expand our understanding of the world. 
 
 ## Experience
 
