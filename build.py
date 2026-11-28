@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import html
 import re
 import shutil
@@ -18,7 +19,7 @@ STYLE_CSS = ROOT / "style.css"
 def render_inline(text: str) -> str:
     escaped = html.escape(text)
     escaped = re.sub(
-        r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
+        r"\[([^\]]+)\]\(((?:https?://|mailto:)[^)\s]+)\)",
         r'<a href="\2" rel="noopener noreferrer">\1</a>',
         escaped,
     )
@@ -105,10 +106,27 @@ def find_chrome() -> str | None:
     return None
 
 
-def build() -> None:
+def inject_email(md_text: str, email: str) -> str:
+    """Insert a mailto link into the contact line above the first horizontal rule."""
+    email_md = f"[{email}](mailto:{email})"
+    lines = md_text.splitlines()
+    for i, line in enumerate(lines):
+        if line.strip() == "---":
+            break
+        for sep in (" · ", " • ", " | "):
+            if sep in line:
+                first, rest = line.split(sep, 1)
+                lines[i] = f"{first}{sep}{email_md}{sep}{rest}"
+                return "\n".join(lines) + ("\n" if md_text.endswith("\n") else "")
+    return md_text
+
+
+def build(email: str | None = None) -> None:
     DIST.mkdir(parents=True, exist_ok=True)
 
     md_text = RESUME_MD.read_text(encoding="utf-8")
+    if email:
+        md_text = inject_email(md_text, email.strip())
     css_text = STYLE_CSS.read_text(encoding="utf-8")
     title = extract_title(md_text)
     body_html = markdown_to_html(md_text)
@@ -137,7 +155,7 @@ def build() -> None:
 
     index_path = DIST / "index.html"
     index_path.write_text(page_html, encoding="utf-8")
-    shutil.copyfile(RESUME_MD, DIST / "resume.md")
+    (DIST / "resume.md").write_text(md_text, encoding="utf-8")
 
     llms_txt = (
         f"# {title}\n\n"
@@ -171,5 +189,15 @@ def build() -> None:
         )
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Build resume site and PDF from resume.md.")
+    parser.add_argument(
+        "--email",
+        help="Optional email address to insert into the contact header (for local/private builds).",
+    )
+    return parser.parse_args()
+
+
 if __name__ == "__main__":
-    build()
+    args = parse_args()
+    build(email=args.email)

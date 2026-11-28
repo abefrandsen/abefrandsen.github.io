@@ -1,7 +1,7 @@
 # Abe Frandsen
 
 **Senior Machine Learning Scientist**  
-Boulder, CO | [github.com/abefrandsen](https://github.com/abefrandsen) | [linkedin.com/in/abe-frandsen](https://www.linkedin.com/in/abe-frandsen/) | [abefrandsen.github.io](https://abefrandsen.github.io)
+Boulder, CO · [github.com/abefrandsen](https://github.com/abefrandsen) · [linkedin.com/in/abe-frandsen](https://www.linkedin.com/in/abe-frandsen/)
 
 ---
 
@@ -48,11 +48,6 @@ Senior machine learning scientist excited about realizing the potential of AI an
 
 ## Education
 
-### Ph.D. in Computer Science - Duke University
-*2022*
-
-### M.S. in Mathematics - Brigham Young University
-*2016*
-
-### B.S. in Mathematics - Brigham Young University
-*2013 · Summa Cum Laude*
+- Ph.D. in Computer Science, Duke University, 2022
+- M.S. in Mathematics, Brigham Young University, 2016
+- B.S. in Mathematics, Brigham Young University, 2013 (*Summa Cum Laude*)
