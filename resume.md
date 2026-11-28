@@ -1,46 +1,58 @@
-# Your Name
+# Abe Frandsen
 
-**Software Engineer — AI & Systems**  
-City, State · [GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Web](https://YOUR_USERNAME.github.io)
+**Senior Machine Learning Scientist**  
+Boulder, CO | [github.com/abefrandsen](https://github.com/abefrandsen) | [linkedin.com/in/abe-frandsen](https://www.linkedin.com/in/abe-frandsen/) | [abefrandsen.github.io](https://abefrandsen.github.io)
 
 ---
 
 ## Summary
 
-Builder focused on production AI systems, developer tools, and full-stack software. Experienced shipping reliable LLM-powered products from prototype to production with strong evaluation, latency, and cost discipline.
+Senior machine learning scientist excited about realizing the potential of AI and ML to accelerate scientific and technological progress. Executes ML work from research to production, maintaining rigorous design and evaluation standards throughout and building infrastructure that elevates both individual and team-wide output. Finds the right abstractions and fruitful research directions when approaching open-ended problems. 
 
 ## Experience
 
-### Senior Software Engineer — Company Name
-*Month Year – Present · Location / Remote*
+### Senior Machine Learning Scientist - Enveda
+*October 2021 - Present · Boulder, CO (promoted from Machine Learning Scientist)*
 
-- Architected and shipped [specific AI/product feature], improving [key metric] by X% across Y users.
-- Built automated evaluation and regression pipelines for LLM workflows, cutting failure rates by X%.
-- Reduced p95 inference latency from Xms to Yms via prompt caching, structured outputs, and model routing.
+- **Structure & Spectrum Prediction Models:** Developed and internally shipped several generations of state-of-the-art ML models to predict molecular structure from tandem mass spectrometry data and the inverse problem (predicting MS2 spectra from structures), exploring innovative ideas in pretraining, architecture, and inference. 
+- **Model Development Infrastructure:** Architected cheminformatics utilities and a PyTorch framework adopted across the ML team that facilitates and standardizes modular, config-driven model design, multi-GPU training and inference, and benchmarking.  
+- **Dataset Platform:** Designed data cleaning and ingestion pipelines that operate on dozens of heterogeneous data sources and created data splitting protocols that produced our official ML training and evaluation splits relied on by multiple teams; played a key role in migrating data backends, including designing and implementing the core database schema.  
+- **Agent-Centric Collaborative Research Framework:** Built a version-controlled, evidence-grounded framework for managing concurrent training runs and a structured research state that enables fertile hypothesis generation.  
 
-### Software Engineer — Previous Company
-*Month Year – Month Year · Location / Remote*
+### Ph.D. Researcher - Duke University Department of Computer Science
+*August 2016 - May 2022 · Durham, NC* 
 
-- Designed and maintained core backend services handling X requests/sec with 99.9% uptime.
-- Led migration from [old system] to [new system], reducing infrastructure cost by X%.
-- Mentored X engineers and established code review and testing standards across the team.
+- **ML Algorithms with Provable Guarantees:** Developed and analyzed local search methods for provable matrix and tensor factorization problems.
+- **Representation Learning:** Designed models for word embeddings with syntactical structure and high-dimensional control systems with latent linear dynamics. 
+- **Publications:** Published peer-reviewed work in ICML, ICLR, and Springer Mathematical Programming.
+
+ 
 
 ## Selected Projects
 
-### Project Name · [github.com/YOUR_USERNAME/project](https://github.com/YOUR_USERNAME/project)
-- Brief one-line description of what it does, why it matters, and measurable traction or technical highlight.
-- Tech stack: Python, TypeScript, etc.
 
-### Second Project · [github.com/YOUR_USERNAME/project-2](https://github.com/YOUR_USERNAME/project-2)
-- Brief one-line description of what it does and key engineering challenge solved.
+### Contour - Agentic ML Research Base · [github.com/abefrandsen/contour](https://github.com/abefrandsen/contour)
+- A minimal plug-in tool that helps keep ML research projects organized and agent-optimized using a Markdown/Git backend and enforcing rigorous provenance.
+- Defines a structured research state and a collection of skills and workflows that help maintain human oversight while enabling AI to do productive work. 
+
+### Confluence - Flexible Data Pipelines & PyTorch Models · [github.com/abefrandsen/confluence](https://github.com/abefrandsen/confluence) 
+- An ergonomic toolset for building and iterating on Python function compositions and PyTorch models in YAML configs.
+- Utilizes OmegaConf features plus minimal additional syntax; supports pre-flight validation to catch bugs early. 
+
 
 ## Technical Skills
 
-- **Languages:** Python, TypeScript, Go, SQL
-- **AI / ML:** LLM evaluation, RAG, tool-calling agents, prompt engineering, PyTorch
-- **Infrastructure:** Docker, Postgres, Redis, GitHub Actions, AWS / GCP
+- **ML:** ML for science, deep learning, unsupervised and self-supervised learning, evaluation and benchmarking
+- **Languages & Libraries:** Python, SQL, PyTorch, PyTorch Lightning, RDKit, NumPy
+- **Data & Infrastructure:** Git, Databricks, Linux 
 
 ## Education
 
-### B.S. in Computer Science — University Name
-*Graduation Year*
+### Ph.D. in Computer Science - Duke University
+*2022*
+
+### M.S. in Mathematics - Brigham Young University
+*2016*
+
+### B.S. in Mathematics - Brigham Young University
+*2013 · Summa Cum Laude*
