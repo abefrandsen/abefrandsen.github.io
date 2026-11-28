@@ -133,15 +133,15 @@ code {
 
 @page {
   size: letter;
-  margin: 0.38in 0.48in;
+  margin: 0.35in 0.45in;
 }
 
 @media print {
   body {
     padding: 0;
     background: #ffffff;
-    font-size: 9.75pt;
-    line-height: 1.3;
+    font-size: 9.25pt;
+    line-height: 1.28;
   }
 
   .toolbar {
